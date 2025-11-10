@@ -1,0 +1,26 @@
+[
+  {
+    "plan_name": "Health Secure Silver",
+    "coverage": 500000,
+    "age_limit": 60,
+    "monthly_premium": 1200,
+    "pre_existing_allowed": false,
+    "ideal_for": "young adults, individual coverage"
+  },
+  {
+    "plan_name": "Family Health Plus",
+    "coverage": 1000000,
+    "age_limit": 65,
+    "monthly_premium": 2500,
+    "pre_existing_allowed": true,
+    "ideal_for": "family of 3-4 members"
+  },
+  {
+    "plan_name": "Senior Care Gold",
+    "coverage": 700000,
+    "age_limit": 80,
+    "monthly_premium": 3000,
+    "pre_existing_allowed": true,
+    "ideal_for": "senior citizens"
+  }
+]
